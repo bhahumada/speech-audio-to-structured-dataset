@@ -1,0 +1,110 @@
+{
+  "20251101_inbound_173_call_6598.mp3": {
+    "agent_id": "173",
+    "call_direction": "inbound",
+    "topic": "status update",
+    "resolved": null,
+    "agent_performance_note": "Good handling, clear guidance.",
+    "call_overall_note": "Information provided; no further action.",
+    "transcript_full": "[Demo transcript] Agent 173 handled a inbound call. Duration ~293.31s."
+  },
+  "20251102_outbound_121_call_3138.mp3": {
+    "agent_id": "121",
+    "call_direction": "outbound",
+    "topic": "status update",
+    "resolved": null,
+    "agent_performance_note": "Followed script; acceptable.",
+    "call_overall_note": "Issue pending; needs review.",
+    "transcript_full": "[Demo transcript] Agent 121 handled a outbound call. Duration ~502.8s."
+  },
+  "20251103_inbound_101_call_4203.mp3": {
+    "agent_id": "101",
+    "call_direction": "inbound",
+    "topic": "follow-up",
+    "resolved": null,
+    "agent_performance_note": "Followed script; acceptable.",
+    "call_overall_note": "Information provided; no further action.",
+    "transcript_full": "[Demo transcript] Agent 101 handled a inbound call. Duration ~72.46s."
+  },
+  "20251104_outbound_154_call_7373.mp3": {
+    "agent_id": "154",
+    "call_direction": "outbound",
+    "topic": "payment agreement",
+    "resolved": true,
+    "agent_performance_note": "Followed script; acceptable.",
+    "call_overall_note": "Customer requested callback.",
+    "transcript_full": "[Demo transcript] Agent 154 handled a outbound call. Duration ~247.66s."
+  },
+  "20251105_inbound_147_call_4353.mp3": {
+    "agent_id": "147",
+    "call_direction": "inbound",
+    "topic": "documentation request",
+    "resolved": true,
+    "agent_performance_note": "Needs clearer closing.",
+    "call_overall_note": "Issue pending; needs review.",
+    "transcript_full": "[Demo transcript] Agent 147 handled a inbound call. Duration ~97.0s."
+  },
+  "20251106_outbound_174_call_7771.mp3": {
+    "agent_id": "174",
+    "call_direction": "outbound",
+    "topic": "follow-up",
+    "resolved": null,
+    "agent_performance_note": "Empathetic and efficient.",
+    "call_overall_note": "Customer requested callback.",
+    "transcript_full": "[Demo transcript] Agent 174 handled a outbound call. Duration ~66.06s."
+  },
+  "20251107_inbound_169_call_4854.mp3": {
+    "agent_id": "169",
+    "call_direction": "inbound",
+    "topic": "general inquiry",
+    "resolved": null,
+    "agent_performance_note": "Empathetic and efficient.",
+    "call_overall_note": "Customer requested callback.",
+    "transcript_full": "[Demo transcript] Agent 169 handled a inbound call. Duration ~392.45s."
+  },
+  "20251108_outbound_138_call_7073.mp3": {
+    "agent_id": "138",
+    "call_direction": "outbound",
+    "topic": "general inquiry",
+    "resolved": false,
+    "agent_performance_note": "Empathetic and efficient.",
+    "call_overall_note": "Customer requested callback.",
+    "transcript_full": "[Demo transcript] Agent 138 handled a outbound call. Duration ~102.85s."
+  },
+  "20251109_inbound_155_call_4492.mp3": {
+    "agent_id": "155",
+    "call_direction": "inbound",
+    "topic": "general inquiry",
+    "resolved": false,
+    "agent_performance_note": "Good handling, clear guidance.",
+    "call_overall_note": "Call resolved with next steps.",
+    "transcript_full": "[Demo transcript] Agent 155 handled a inbound call. Duration ~302.83s."
+  },
+  "20251110_outbound_190_call_3189.mp3": {
+    "agent_id": "190",
+    "call_direction": "outbound",
+    "topic": "documentation request",
+    "resolved": null,
+    "agent_performance_note": "Good handling, clear guidance.",
+    "call_overall_note": "Customer requested callback.",
+    "transcript_full": "[Demo transcript] Agent 190 handled a outbound call. Duration ~478.91s."
+  },
+  "20251111_inbound_113_call_5851.mp3": {
+    "agent_id": "113",
+    "call_direction": "inbound",
+    "topic": "general inquiry",
+    "resolved": false,
+    "agent_performance_note": "Empathetic and efficient.",
+    "call_overall_note": "Resolved during call.",
+    "transcript_full": "[Demo transcript] Agent 113 handled a inbound call. Duration ~328.8s."
+  },
+  "20251112_outbound_186_call_8125.mp3": {
+    "agent_id": "186",
+    "call_direction": "outbound",
+    "topic": "documentation request",
+    "resolved": true,
+    "agent_performance_note": "Followed script; acceptable.",
+    "call_overall_note": "Call resolved with next steps.",
+    "transcript_full": "[Demo transcript] Agent 186 handled a outbound call. Duration ~443.11s."
+  }
+}

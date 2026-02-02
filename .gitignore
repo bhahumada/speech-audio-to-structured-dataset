@@ -1,0 +1,27 @@
+# Secrets & configs
+.env
+config/*.yaml
+config/*.yml
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Outputs
+outputs/
+*.xlsx
+*.csv
+*.jsonl
+*.log
+
+# OS / IDE
+.DS_Store
+.vscode/
+.idea/
+
+# Python packaging
+*.egg-info/
+dist/
+build/

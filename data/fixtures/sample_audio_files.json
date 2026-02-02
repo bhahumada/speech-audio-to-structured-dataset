@@ -1,0 +1,74 @@
+[
+  {
+    "filename": "20251101_inbound_173_call_6598.mp3",
+    "source_uri": "gs://example-bucket/calls/20251101_inbound_173_call_6598.mp3",
+    "size_bytes": 2215995,
+    "sha256": "demo-83f75f394926ad6a2ff784b025654aca"
+  },
+  {
+    "filename": "20251102_outbound_121_call_3138.mp3",
+    "source_uri": "gs://example-bucket/calls/20251102_outbound_121_call_3138.mp3",
+    "size_bytes": 5365785,
+    "sha256": "demo-c7e02804f3299a42df4ee5c63932634d"
+  },
+  {
+    "filename": "20251103_inbound_101_call_4203.mp3",
+    "source_uri": "gs://example-bucket/calls/20251103_inbound_101_call_4203.mp3",
+    "size_bytes": 4775482,
+    "sha256": "demo-8ac900f87b6b677d244d91a299d9bd45"
+  },
+  {
+    "filename": "20251104_outbound_154_call_7373.mp3",
+    "source_uri": "gs://example-bucket/calls/20251104_outbound_154_call_7373.mp3",
+    "size_bytes": 2712998,
+    "sha256": "demo-35f2ec135431ee8f383ffccc8e4b51c4"
+  },
+  {
+    "filename": "20251105_inbound_147_call_4353.mp3",
+    "source_uri": "gs://example-bucket/calls/20251105_inbound_147_call_4353.mp3",
+    "size_bytes": 5950417,
+    "sha256": "demo-0f0bc287cfaf934a12054ce5b7d6e263"
+  },
+  {
+    "filename": "20251106_outbound_174_call_7771.mp3",
+    "source_uri": "gs://example-bucket/calls/20251106_outbound_174_call_7771.mp3",
+    "size_bytes": 637748,
+    "sha256": "demo-3fca00f5735635c2faeebb02f1f7675a"
+  },
+  {
+    "filename": "20251107_inbound_169_call_4854.mp3",
+    "source_uri": "gs://example-bucket/calls/20251107_inbound_169_call_4854.mp3",
+    "size_bytes": 4921469,
+    "sha256": "demo-5ade14ca5cbea89dd525087e25737e40"
+  },
+  {
+    "filename": "20251108_outbound_138_call_7073.mp3",
+    "source_uri": "gs://example-bucket/calls/20251108_outbound_138_call_7073.mp3",
+    "size_bytes": 1449506,
+    "sha256": "demo-1e934d77da83188a3a4b1a42f8625a10"
+  },
+  {
+    "filename": "20251109_inbound_155_call_4492.mp3",
+    "source_uri": "gs://example-bucket/calls/20251109_inbound_155_call_4492.mp3",
+    "size_bytes": 889121,
+    "sha256": "demo-0ec74695a9819d611b1617a9982116d1"
+  },
+  {
+    "filename": "20251110_outbound_190_call_3189.mp3",
+    "source_uri": "gs://example-bucket/calls/20251110_outbound_190_call_3189.mp3",
+    "size_bytes": 5234736,
+    "sha256": "demo-bc238a419bd663189302d5a0da53b0b8"
+  },
+  {
+    "filename": "20251111_inbound_113_call_5851.mp3",
+    "source_uri": "gs://example-bucket/calls/20251111_inbound_113_call_5851.mp3",
+    "size_bytes": 5980522,
+    "sha256": "demo-598180ae55cd01c42521f11f2300a5f6"
+  },
+  {
+    "filename": "20251112_outbound_186_call_8125.mp3",
+    "source_uri": "gs://example-bucket/calls/20251112_outbound_186_call_8125.mp3",
+    "size_bytes": 3007826,
+    "sha256": "demo-b9fef1850d12f71cae21641b151cbe9a"
+  }
+]

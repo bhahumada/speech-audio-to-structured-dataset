@@ -1,0 +1,74 @@
+{
+  "20251101_inbound_173_call_6598.mp3": {
+    "duration_sec": 293.31,
+    "codec_name": "mp3",
+    "sample_rate_hz": 44100,
+    "channels": 2
+  },
+  "20251102_outbound_121_call_3138.mp3": {
+    "duration_sec": 502.8,
+    "codec_name": "mp3",
+    "sample_rate_hz": 44100,
+    "channels": 2
+  },
+  "20251103_inbound_101_call_4203.mp3": {
+    "duration_sec": 72.46,
+    "codec_name": "mp3",
+    "sample_rate_hz": 44100,
+    "channels": 2
+  },
+  "20251104_outbound_154_call_7373.mp3": {
+    "duration_sec": 247.66,
+    "codec_name": "mp3",
+    "sample_rate_hz": 44100,
+    "channels": 2
+  },
+  "20251105_inbound_147_call_4353.mp3": {
+    "duration_sec": 97.0,
+    "codec_name": "mp3",
+    "sample_rate_hz": 44100,
+    "channels": 2
+  },
+  "20251106_outbound_174_call_7771.mp3": {
+    "duration_sec": 66.06,
+    "codec_name": "mp3",
+    "sample_rate_hz": 44100,
+    "channels": 2
+  },
+  "20251107_inbound_169_call_4854.mp3": {
+    "duration_sec": 392.45,
+    "codec_name": "mp3",
+    "sample_rate_hz": 44100,
+    "channels": 2
+  },
+  "20251108_outbound_138_call_7073.mp3": {
+    "duration_sec": 102.85,
+    "codec_name": "mp3",
+    "sample_rate_hz": 44100,
+    "channels": 2
+  },
+  "20251109_inbound_155_call_4492.mp3": {
+    "duration_sec": 302.83,
+    "codec_name": "mp3",
+    "sample_rate_hz": 44100,
+    "channels": 2
+  },
+  "20251110_outbound_190_call_3189.mp3": {
+    "duration_sec": 478.91,
+    "codec_name": "mp3",
+    "sample_rate_hz": 44100,
+    "channels": 2
+  },
+  "20251111_inbound_113_call_5851.mp3": {
+    "duration_sec": 328.8,
+    "codec_name": "mp3",
+    "sample_rate_hz": 44100,
+    "channels": 2
+  },
+  "20251112_outbound_186_call_8125.mp3": {
+    "duration_sec": 443.11,
+    "codec_name": "mp3",
+    "sample_rate_hz": 44100,
+    "channels": 2
+  }
+}
